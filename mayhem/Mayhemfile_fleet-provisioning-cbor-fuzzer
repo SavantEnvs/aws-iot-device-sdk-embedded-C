@@ -1,0 +1,9 @@
+project: savantenvs/aws-iot-device-sdk-embedded-C
+target: fleet-provisioning-cbor-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fleet-provisioning-cbor-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/fleet_provisioning_cbor_fuzzer
+    libfuzzer: true
+    timeout: 5

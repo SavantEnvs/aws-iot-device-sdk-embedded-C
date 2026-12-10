@@ -1,0 +1,9 @@
+project: savantenvs/aws-iot-device-sdk-embedded-C
+target: http-response-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http-response-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/http_response_fuzzer
+    libfuzzer: true
+    timeout: 5

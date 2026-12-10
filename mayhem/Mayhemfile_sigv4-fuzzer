@@ -1,0 +1,9 @@
+project: savantenvs/aws-iot-device-sdk-embedded-C
+target: sigv4-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sigv4-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/sigv4_fuzzer
+    libfuzzer: true
+    timeout: 5

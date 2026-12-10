@@ -1,0 +1,1 @@
+{"afr_ota":{"protocols":["MQTT"],"streamname":"s1","files":[{"filepath":"/f1","filesize":10,"fileid":0,"certfile":"c1","sig-sha256-ecdsa":"AAAA"},{"filepath":"/f2","filesize":20,"fileid":1,"certfile":"c2","sig-sha256-ecdsa":"BBBB","fileType":2}]}}

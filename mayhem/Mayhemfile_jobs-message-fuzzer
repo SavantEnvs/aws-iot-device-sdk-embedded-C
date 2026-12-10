@@ -1,0 +1,9 @@
+project: savantenvs/aws-iot-device-sdk-embedded-C
+target: jobs-message-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/jobs-message-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/jobs_message_fuzzer
+    libfuzzer: true
+    timeout: 5

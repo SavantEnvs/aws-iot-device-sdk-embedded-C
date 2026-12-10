@@ -1,0 +1,9 @@
+project: savantenvs/aws-iot-device-sdk-embedded-C
+target: json-search-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/json-search-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/json_search_fuzzer
+    libfuzzer: true
+    timeout: 5

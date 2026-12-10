@@ -1,0 +1,9 @@
+project: savantenvs/aws-iot-device-sdk-embedded-C
+target: shadow-topic-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/shadow-topic-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/shadow_topic_fuzzer
+    libfuzzer: true
+    timeout: 5

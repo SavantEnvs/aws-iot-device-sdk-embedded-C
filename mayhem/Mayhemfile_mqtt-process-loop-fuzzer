@@ -1,0 +1,9 @@
+project: savantenvs/aws-iot-device-sdk-embedded-C
+target: mqtt-process-loop-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mqtt-process-loop-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/mqtt_process_loop_fuzzer
+    libfuzzer: true
+    timeout: 5

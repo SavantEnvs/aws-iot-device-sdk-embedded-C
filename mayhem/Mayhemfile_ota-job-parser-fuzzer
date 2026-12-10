@@ -1,0 +1,9 @@
+project: savantenvs/aws-iot-device-sdk-embedded-C
+target: ota-job-parser-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ota-job-parser-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/ota_job_parser_fuzzer
+    libfuzzer: true
+    timeout: 5
